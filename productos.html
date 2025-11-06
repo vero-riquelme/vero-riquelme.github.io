@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café del Valle - Productos</title>
+  <!-- Hoja de estilos principal: contiene tipografías, colores, layout y reglas responsive. -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Café del Valle</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html" class="activo">Productos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="productos">
+      <h2>Nuestros productos</h2>
+      <!--
+        Contenedor de tarjetas de producto:
+        - .tarjetas: grid/flex contenedor
+        - .tarjeta: bloque individual con imagen, título y descripción
+      -->
+      <div class="tarjetas">
+        <!-- Tarjeta: Espresso -->
+        <div class="tarjeta">
+          <!--
+            Imagen del producto:
+            - class .img-producto aplica tamaño fijo y object-fit: cover para recorte consistente
+            - src apunta a la carpeta proyecto_cafe/img donde están las fotos reales
+            - alt proporciona texto alternativo para accesibilidad
+          -->
+          <img class="img-producto" src="proyecto_cafe/img/Espresso.jpg" alt="Espresso">
+          <h3>Espresso</h3>
+          <p>Café intenso con aroma profundo, ideal para los amantes del sabor fuerte.</p>
+        </div>
+
+        <!-- Tarjeta: Latte -->
+        <div class="tarjeta">
+          <img class="img-producto" src="proyecto_cafe/img/Latte.jpg" alt="Latte">
+          <h3>Latte</h3>
+          <p>Combinación perfecta de espresso, leche vaporizada y arte latte.</p>
+        </div>
+
+        <!-- Tarjeta: Tostado artesanal -->
+        <div class="tarjeta">
+          <img class="img-producto" src="proyecto_cafe/img/tostado.jpg" alt="Tostado artesanal">
+          <h3>Tostado artesanal</h3>
+          <p>Pan artesanal con jamón y queso, tostado a la perfección.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Café del Valle | Mina Clavero, Córdoba.</p>
+  </footer>
+</body>
+</html>
